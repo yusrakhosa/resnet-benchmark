@@ -1,0 +1,51 @@
+{
+  "run_name": "cifar100_resnet32_scA_aug1_e40_s0",
+  "config": {
+    "dataset": "cifar100",
+    "arch": "resnet",
+    "depth": 32,
+    "shortcut": "A",
+    "augment": true,
+    "epochs": 40,
+    "batch_size": 128,
+    "lr": 0.1,
+    "momentum": 0.9,
+    "weight_decay": 0.0001,
+    "milestones": [
+      0.5,
+      0.75
+    ],
+    "warmup_epochs": 0.0,
+    "val_size": 5000,
+    "seed": 0,
+    "amp": true,
+    "train_subset": null,
+    "tag": ""
+  },
+  "params": 470004,
+  "train_time_s": 310.06780457496643,
+  "env": {
+    "torch": "2.14.1+cu130",
+    "cuda": true,
+    "gpu": "Tesla T4"
+  },
+  "test": {
+    "top1_acc": 64.25999999999999,
+    "top1_err": 35.74,
+    "top5_err": 11.050000000000004,
+    "precision_macro": 64.48770847582348,
+    "recall_macro": 64.26,
+    "f1_macro": 64.20277842785812,
+    "n": 10000
+  },
+  "val": {
+    "top1_acc": 64.5,
+    "top1_err": 35.5,
+    "top5_err": 11.060000000000002,
+    "precision_macro": 64.43557105572528,
+    "recall_macro": 64.36173137628778,
+    "f1_macro": 64.15166445376427,
+    "n": 5000
+  },
+  "final_train_err": 23.177777777777777
+}

@@ -1,0 +1,51 @@
+{
+  "run_name": "cifar100_plain56_scA_aug1_e40_s0",
+  "config": {
+    "dataset": "cifar100",
+    "arch": "plain",
+    "depth": 56,
+    "shortcut": "A",
+    "augment": true,
+    "epochs": 40,
+    "batch_size": 128,
+    "lr": 0.1,
+    "momentum": 0.9,
+    "weight_decay": 0.0001,
+    "milestones": [
+      0.5,
+      0.75
+    ],
+    "warmup_epochs": 0.0,
+    "val_size": 5000,
+    "seed": 0,
+    "amp": true,
+    "train_subset": null,
+    "tag": ""
+  },
+  "params": 858868,
+  "train_time_s": 489.47896242141724,
+  "env": {
+    "torch": "2.14.1+cu130",
+    "cuda": true,
+    "gpu": "Tesla T4"
+  },
+  "test": {
+    "top1_acc": 32.45,
+    "top1_err": 67.55,
+    "top5_err": 38.3,
+    "precision_macro": 31.141336303089513,
+    "recall_macro": 32.45,
+    "f1_macro": 31.215294834168628,
+    "n": 10000
+  },
+  "val": {
+    "top1_acc": 32.66,
+    "top1_err": 67.34,
+    "top5_err": 38.080000000000005,
+    "precision_macro": 31.280579315147154,
+    "recall_macro": 32.723004667319046,
+    "f1_macro": 31.21712192375594,
+    "n": 5000
+  },
+  "final_train_err": 66.70666666666666
+}

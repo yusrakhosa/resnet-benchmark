@@ -1,0 +1,58 @@
+{
+  "summary": {
+    "cifar10": {
+      "n_train": 50000,
+      "n_test": 10000,
+      "classes": 10,
+      "train_per_class": [
+        5000,
+        5000
+      ],
+      "test_per_class": [
+        1000,
+        1000
+      ],
+      "split": "45000/5000",
+      "val_per_class": [
+        478,
+        526
+      ]
+    },
+    "cifar100": {
+      "n_train": 50000,
+      "n_test": 10000,
+      "classes": 100,
+      "train_per_class": [
+        500,
+        500
+      ],
+      "test_per_class": [
+        100,
+        100
+      ],
+      "split": "45000/5000",
+      "val_per_class": [
+        30,
+        63
+      ]
+    }
+  },
+  "quality": {
+    "cifar10": {
+      "dup_within_train": 0,
+      "dup_within_test": 0,
+      "test_images_also_in_train": 0,
+      "near_blank_images": 0,
+      "labels_in_range": true,
+      "all_images_32x32x3": true
+    },
+    "cifar100": {
+      "dup_within_train": 14,
+      "dup_within_test": 2,
+      "test_images_also_in_train": 10,
+      "near_blank_images": 0,
+      "labels_in_range": true,
+      "all_images_32x32x3": true
+    }
+  }
+}

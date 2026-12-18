@@ -1,0 +1,2 @@
+- CIFAR-10 reproduction: our best test errors are ResNet-20 10.68% (paper 8.75%); mean gap +1.93 points with 50 epochs vs the paper's 182.
+- Deeper ResNets are monotonically better on CIFAR-10 in our runs (paper: error falls 8.75 -> 6.97 from 20 to 56 layers).

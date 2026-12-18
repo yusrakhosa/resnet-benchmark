@@ -1,0 +1,7 @@
+dataset,split,n_images,n_batches,x_shape,y_shape,x_dtype,x_mean,x_std,y_min,y_max
+cifar10,train,45000,352,"(128, 3, 32, 32)","(128,)",torch.float32,-0.261,1.129,0,9
+cifar10,val,5000,40,"(128, 3, 32, 32)","(128,)",torch.float32,-0.004,0.958,0,9
+cifar10,test,10000,79,"(128, 3, 32, 32)","(128,)",torch.float32,-0.02,1.017,0,9
+cifar100,train,45000,352,"(128, 3, 32, 32)","(128,)",torch.float32,-0.233,1.131,0,98
+cifar100,val,5000,40,"(128, 3, 32, 32)","(128,)",torch.float32,0.038,1.0,1,99
+cifar100,test,10000,79,"(128, 3, 32, 32)","(128,)",torch.float32,0.037,1.006,0,97

@@ -1,0 +1,6 @@
+variant (one change vs baseline),top-1 err %,top-5 err %,macro-F1 %,Δ top-1 vs baseline,params
+"baseline: ResNet-20, shortcut A, aug",37.97,12.30,61.94,0.0,275572
+shortcut B (1x1 projection),37.55,11.62,62.44,-0.4200000000000088,278324
+no data augmentation,50.28,20.79,49.92,12.309999999999995,275572
+no shortcuts (plain-20),42.85,14.92,56.91,4.8799999999999955,275572
+deeper: ResNet-56,39.06,13.34,60.84,1.0899999999999892,858868
