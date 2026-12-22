@@ -1,0 +1,12 @@
+# M5 demo dry-run checklist (do this in Week 15, then again 1 hour before the demo)
+- [ ] All checkpoints are on GitHub (`checkpoints/` contains the CIFAR-10 and CIFAR-100 ResNet-56 and plain-56 `.pt` files).
+- [ ] Open `members/faizan/F3_M4_M5_demo.ipynb` in Colab with a **T4 GPU** → *Run all* → the model list shows ≥ 4 models.
+- [ ] The offline test cell runs: on CIFAR-10 the ResNet-56 gets most of the 5 random images right.
+- [ ] The public `gradio.live` link opens on a phone (proves it works on any device).
+- [ ] **Classify tab:** random test image → top-5 bar appears in < 2 s.
+- [ ] **Classify tab:** upload your own photo (cat / car / plane) → sensible prediction. Have 3 photos ready in a folder.
+- [ ] **Plain vs ResNet tab:** plain-56 vs ResNet-56 on a few random images. Find one example where only the ResNet is right, and remember its test index.
+- [ ] **Results tab:** tables and figures are visible.
+- [ ] Backup: screenshots of each tab in the slides, in case the internet or Colab fails.
+- [ ] Timing: demo ≤ 2 minutes. Script: *problem → one image → plain vs ResNet → results tab*.
+- [ ] Every member can explain one tab (see `VIVA_PREP.md`).
